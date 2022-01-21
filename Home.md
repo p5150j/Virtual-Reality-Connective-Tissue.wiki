@@ -12,4 +12,7 @@ What if we could interact with a virtual world in a way that changed the tangibl
 
 How do we start? Welp that's what these Virtual-Reality-Connective-Tissue experiments aim to answer, or at least give us a direction for some real-world use cases that aren't just consuming media types.
 
+## Subpages:
+
+* [XP 1: Human virtual touch GPIO translation](https://github.com/p5150j/Virtual-Reality-Connective-Tissue/wiki/XP-1:-Human-virtual-touch-GPIO-translation)
 
