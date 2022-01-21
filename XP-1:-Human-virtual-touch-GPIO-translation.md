@@ -10,7 +10,9 @@ What if we could interact with a virtual world in a way that changed the tangibl
 
 How do we start? Welp that's what these Virtual-Reality-Connective-Tissue experiments aim to answer, or at least give us a direction for some real-world use cases that aren't just consuming media types.
 
-## XP 1: Human virtual touch GPIO translation 
+## Experiment  1: Human virtual touch GPIO translation 
+
+For this we will need 4 things, we will need some buttons in a virtual world, we will need a way for the user to interact with the buttons, we will need a way for the buttons to communicate with an external real-world device (rest API) and a 2nd device in the real world to respond to visual events.
 
 ![ezgif-7-c2508e0427](https://user-images.githubusercontent.com/444888/150306532-bf11af13-1b0a-4d2d-97e4-647b6105a7b3.gif)
 
