@@ -11,6 +11,8 @@ What if we could interact with a virtual world in a way that changed the tangibl
 How do we start? Welp that's what these Virtual-Reality-Connective-Tissue experiments aim to answer, or at least give us a direction for some real-world use cases that aren't just consuming media types.
 
 ## Experiment  1: Human virtual touch GPIO translation 
+So can we make a simple light turn on and off in the real world from an event we take in the virtual world? 
+>Like a Virtual-Reality-Connective-Tissue equivalent of a `hello world` app?
 
 For this we will need 4 things:
 * some buttons in a virtual world
